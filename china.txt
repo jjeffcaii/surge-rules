@@ -29,17 +29,6 @@ DOMAIN-SUFFIX,byteintl.com
 DOMAIN-SUFFIX,byteigtm.com
 DOMAIN-SUFFIX,douyin.com
 
-# Alibaba
-DOMAIN-SUFFIX,antfin.com
-DOMAIN-SUFFIX,tbsite.net
-DOMAIN-SUFFIX,aliway.com
-DOMAIN-SUFFIX,alicdn.com
-DOMAIN-SUFFIX,atatech.org
-DOMAIN-SUFFIX,taobao.com
-DOMAIN-KEYWORD,dingtalk
-DOMAIN-KEYWORD,aliyun
-DOMAIN-KEYWORD,alibaba
-
 # iQIYI
 DOMAIN-SUFFIX,iqiyi.com
 DOMAIN-SUFFIX,gitv.tv

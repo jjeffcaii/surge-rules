@@ -1,0 +1,13 @@
+# Alibaba
+DOMAIN-SUFFIX,antfin.com
+DOMAIN-SUFFIX,tbsite.net
+DOMAIN-SUFFIX,aliway.com
+DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,atatech.org
+DOMAIN-SUFFIX,taobao.com
+DOMAIN-KEYWORD,dingtalk
+DOMAIN-KEYWORD,aliyun
+DOMAIN-KEYWORD,alibaba
+IP-CIDR,11.0.0.0/8,no-resolve
+IP-CIDR,30.0.0.0/8,no-resolve
+IP-CIDR,100.64.0.0/10,no-resolve
